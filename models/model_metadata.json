@@ -1,0 +1,18 @@
+{
+  "model": "yolo11n.pt",
+  "class_names": [
+    "with_mask",
+    "without_mask",
+    "mask_weared_incorrect"
+  ],
+  "imgsz": 640,
+  "default_confidence": 0.25,
+  "seed": 42,
+  "epochs_requested": 100,
+  "batch": 16,
+  "dataset_url": "https://www.kaggle.com/datasets/andrewmvd/face-mask-detection",
+  "python": "3.13.18",
+  "ultralytics": "8.4.250",
+  "torch": "2.14.1+cu130",
+  "best_pt_sha256": "1e1b0ab3da159c677e22c8a23cf44467c23710c17df57381ecb06e77faa3e45b"
+}

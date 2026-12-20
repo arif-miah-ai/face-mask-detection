@@ -1,0 +1,4 @@
+split,images,with_mask,without_mask,mask_weared_incorrect
+train,598,2291,530,94
+val,170,597,114,11
+test,85,344,73,18
